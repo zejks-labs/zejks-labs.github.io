@@ -1,0 +1,35 @@
+title: "Zejks Labs"
+description: "Zejks Labs is a cutting-edge development organization specializing in Unity development and game creation. We craft innovative solutions that empower creators to build extraordinary digital experiences."
+baseurl: ""
+url: "https://zejks-labs.github.io"
+
+author:
+  name: "Zejks Labs"
+  email: "zejks.labs@gmail.com"
+
+github_username: zejks-labs
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+lang: en_US
+timezone: UTC
+permalink: /:title/
+
+exclude:
+  - Gemfile
+  - README.md
+  - LICENSE
+
+include:
+  - app-ads.txt
+
+company:
+  name: "Zejks Labs"
+  tagline: "Crafting the Future of Digital Experiences"
+  focus: "Unity development and innovative game solutions"
